@@ -10,6 +10,7 @@ PAGE = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{about}">
+<meta name="google-site-verification" content="wS5ghx-h4FKd2zJXVgihtysFiT9tE7HQZ_aybPjhAXI" />
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
